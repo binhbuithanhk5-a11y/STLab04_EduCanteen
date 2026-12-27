@@ -1,0 +1,5 @@
+........................................................................ [ 41%]
+........................................................................ [ 82%]
+..............................                                           [100%]
+- Generated html report: file:///C:/Users/tgdd/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/852279f5-2eb1-4846-b263-a26680f995de/5b93b9c2-6497-4729-bf22-ac314944e7a6/scratch-2026-12-25-2f819c/STLab04_EduCanteen/stlab04_assignment/reports/v2/pytest_report.html -
+174 passed in 3.02s
