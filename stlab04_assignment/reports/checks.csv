@@ -1,0 +1,10 @@
+﻿Yêu cầu,Kết quả,Đạt
+Tổng số test ≥ 48,174,True
+Mỗi REQ ≥ 3 test (REQ ít nhất),6,True
+positive ≥ 10,29,True
+negative ≥ 15,115,True
+edge ≥ 8,30,True
+"auth test ≥ 8 (401, 403, dữ liệu người khác)",19,True
+Hàm dùng parametrize ≥ 6,35,True
+Test UNMAPPED = 0,0,True
+File test chứa mật khẩu / email / địa chỉ API = 0,0,True

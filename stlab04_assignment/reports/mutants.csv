@@ -1,0 +1,12 @@
+﻿mutant,bộ test đầy đủ,chỉ kiểm tra status,số test đỏ,REQ phát hiện,ví dụ test phát hiện
+M0: không đổi gì (đối chứng),SURVIVED,SURVIVED,0,,
+M1: line_total quên nhân quantity,KILLED,SURVIVED,2,REQ-08,test_positive_order_returns_201_with_correct_total
+M2: cho đặt vượt kho 1 suất,KILLED,SURVIVED,4,REQ-09,test_negative_over_stock_returns_409[4-5]
+M3: STUDENT tạo được món,KILLED,SURVIVED,1,REQ-05,test_negative_student_token_returns_403[POST]
+M4: price cho phép đến 201.000,KILLED,SURVIVED,1,REQ-06,test_negative_invalid_field_returns_422[price-201000]
+M5: hủy đơn không trả lại kho,KILLED,SURVIVED,3,REQ-11,test_positive_cancel_returns_stock[owner]
+M6: xem được đơn của người khác,KILLED,SURVIVED,1,REQ-10,test_negative_other_student_returns_403
+M7: khóa sau 4 lần sai thay vì 3,KILLED,SURVIVED,1,REQ-04,test_edge_fourth_attempt_after_three_wrong_is_blocked
+M8: DELETE trả 200 thay vì 204,KILLED,KILLED,2,REQ-07,test_positive_delete_returns_204_then_404
+M9: xóa được món trong đơn PENDING,KILLED,SURVIVED,1,REQ-07,test_negative_dish_in_pending_order_returns_409
+M10: Location của đơn thiếu id,KILLED,SURVIVED,1,REQ-08,test_positive_order_returns_201_with_correct_total

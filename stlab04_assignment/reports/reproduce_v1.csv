@@ -1,0 +1,13 @@
+﻿defect,request,expected,actual,đúng requirement
+DEF-01,GET /dishes/8,"stock 0, available False","stock 0, available True",SAI
+DEF-02,GET /dishes?limit=abc,422 INVALID_PARAM,500 INTERNAL_ERROR,SAI
+DEF-02,GET /dishes?limit=,422 INVALID_PARAM,500 INTERNAL_ERROR,SAI
+DEF-03,"SV1: DELETE /dishes/{id}, rồi GET lại",403 FORBIDDEN; GET 200,204; GET 404,SAI
+DEF-04,"SV1: POST /orders [A × 3 (kho 10), B × 2 (kho 1)]","409 OUT_OF_STOCK; kho A 10, B 1","409 OUT_OF_STOCK; kho A 7, B 1",SAI
+DEF-05,"SV2: POST /orders/{đơn của SV1}/cancel, rồi SV1 GET lại",403 FORBIDDEN; đơn PENDING,200; đơn CANCELLED,SAI
+DEF-06,STAFF: PATCH /orders/{đơn DONE}/status {'status': None},409 INVALID_TRANSITION; đơn DONE,200; đơn None,SAI
+DEF-06,STAFF: PATCH /orders/{đơn DONE}/status {},409 INVALID_TRANSITION; đơn DONE,500 INTERNAL_ERROR; đơn DONE,SAI
+DEF-07,GET /dishes/² (%C2%B2),422 INVALID_PARAM,500 INTERNAL_ERROR,SAI
+DEF-07,GET /dishes/999...9 (5000 chữ số),422 INVALID_PARAM,500 INTERNAL_ERROR,SAI
+DEF-08,"STAFF: PATCH /dishes/{id} {""name"": ""\ud800\ud800""}, rồi GET /dishes?limit=20",422 VALIDATION_ERROR; GET 200,500 INTERNAL_ERROR; GET 500,SAI
+DEF-09,"POST /auth/login, body = '[' × 100.000",400 INVALID_JSON,500 INTERNAL_ERROR,SAI
