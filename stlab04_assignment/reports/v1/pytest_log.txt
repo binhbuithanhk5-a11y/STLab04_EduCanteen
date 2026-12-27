@@ -1,0 +1,103 @@
+.............FFF.............F.F........................F............... [ 41%]
+..................................................FFF.........F......... [ 82%]
+.FF...............FF.FF.F...FF                                           [100%]
+================================== FAILURES ===================================
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_dishes.py:60: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_dishes.py:60: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_dishes.py:60: assert 500 == 422
+E   assert (0, True) == (0, False)
+      
+      At index 1 diff: True != False
+      Use -v to get more diff
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_dishes.py:115: assert (0, True) == (0, False)
+E   assert (0, True) == (0, False)
+      
+      At index 1 diff: True != False
+      Use -v to get more diff
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_dishes.py:119: assert (0, True) == (0, False)
+E   AssertionError: STUDENT DELETE -> 204
+    assert 204 == 403
+     +  where 204 = <Response [204]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_staff.py:99: AssertionError: STUDENT DELETE -> 204
+E   assert (7, 1) == (10, 1)
+      
+      At index 0 diff: 7 != 10
+      Use -v to get more diff
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:93: assert (7, 1) == (10, 1)
+E   assert 7 == 10
+     +  where 7 = stock_of(<conftest.ApiClient object at 0x000002DE36AB82F0>, 77)
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:98: assert 7 == 10
+E   AssertionError: assert (409, 'OUT_OF_STOCK') == (404, 'DISH_NOT_FOUND')
+      
+      At index 0 diff: 409 != 404
+      Use -v to get more diff
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:103: AssertionError: assert (409, 'OUT_OF_STOCK') == (404, 'DISH_NOT_FOUND')
+E   AssertionError: SV2 hủy đơn của SV1 -> 200
+    assert 200 == 403
+     +  where 200 = <Response [200]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:162: AssertionError: SV2 hủy đơn của SV1 -> 200
+E   AssertionError: {"id":27,"student_id":1,"status":null,"items":[{"dish_id":102,"quantity":1,"unit_price":10000,"line_total":10000}],"total":10000,"created_at":"2026-12-25T06:30:58+00:00"}
+    assert 200 == 409
+     +  where 200 = <Response [200]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:226: AssertionError: {"id":27,"student_id":1,"status":null,"items":[{"dish_id":102,"quantity":1,"unit_price":10000,"line_total":10000}],"total":10000,"created_at":"2026-12-25T06:30:58+00:00"}
+E   AssertionError: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 409
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:226: AssertionError: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: limit-text -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:260: AssertionError: limit-text -> 500
+E   AssertionError: limit-empty -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:260: AssertionError: limit-empty -> 500
+E   AssertionError: page-superscript -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:260: AssertionError: page-superscript -> 500
+E   AssertionError: id-superscript -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:260: AssertionError: id-superscript -> 500
+E   AssertionError: id-5000-digits -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:260: AssertionError: id-5000-digits -> 500
+E   AssertionError: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 400
+     +  where 500 = <Response [500]>.status_code
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:265: AssertionError: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   assert (500, 500) == (422, 200)
+      
+      At index 0 diff: 500 != 422
+      Use -v to get more diff
+C:\Users\tgdd\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\852279f5-2eb1-4846-b263-a26680f995de\5b93b9c2-6497-4729-bf22-ac314944e7a6\scratch-2026-12-25-2f819c\STLab04_EduCanteen\stlab04_assignment\test_orders.py:271: assert (500, 500) == (422, 200)
+- Generated html report: file:///C:/Users/tgdd/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/852279f5-2eb1-4846-b263-a26680f995de/5b93b9c2-6497-4729-bf22-ac314944e7a6/scratch-2026-12-25-2f819c/STLab04_EduCanteen/stlab04_assignment/reports/v1/pytest_report.html -
+=========================== short test summary info ===========================
+FAILED test_dishes.py::TestReq01Pagination::test_negative_limit_not_integer_returns_422[text]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_limit_not_integer_returns_422[empty]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_limit_not_integer_returns_422[decimal]
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_available_follows_stock[0-False]
+FAILED test_dishes.py::TestReq03DishDetail::test_negative_sold_out_seed_dish_is_not_available
+FAILED test_staff.py::TestReq05StaffOnly::test_negative_student_token_returns_403[DELETE]
+FAILED test_orders.py::TestReq09Stock::test_negative_one_line_over_stock_keeps_all_stock
+FAILED test_orders.py::TestReq09Stock::test_negative_unknown_dish_keeps_all_stock
+FAILED test_orders.py::TestReq09Stock::test_edge_unknown_dish_is_checked_before_stock
+FAILED test_orders.py::TestReq11Cancel::test_negative_other_student_cannot_cancel
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_wrong_transition_returns_409[DONE-null]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_wrong_transition_returns_409[DONE-missing]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[limit-text]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[limit-empty]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[page-superscript]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[id-superscript]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[id-5000-digits]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_deeply_nested_json_returns_4xx
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_invalid_unicode_name_does_not_break_menu
+19 failed, 155 passed in 3.16s
